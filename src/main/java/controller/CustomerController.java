@@ -16,8 +16,7 @@ import java.util.ArrayList;
 import java.util.ResourceBundle;
 
 public class CustomerController implements Initializable {
-
-
+    
     @FXML
     private TableColumn colCity;
 

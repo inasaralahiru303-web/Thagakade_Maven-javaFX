@@ -1,10 +1,7 @@
 package model;
-
-
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.ToString;
-
 
 public class CustomerModel {
     private String id;
